@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolingo Ya Sucre – Pâtisserie artisanale</title>
+  <link rel="stylesheet" href="styl.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Polices Google : Playfair pour les titres, Open Sans pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — Logo + navigation principale
+       sticky : reste visible en scrollant
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <h1>Pâtisserie</h1>
+    <nav>
+      <ul id="topmenu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="Boutique.html">Boutique</a></li>
+        <li><a href="Commandes-et-livraison.html">Livraison</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <!-- Panier : le badge #cart-count est mis à jour par script.js -->
+        <li class="nav-cart">
+          <a href="Panier.html">Panier <span id="cart-count"></span></a>
+        </li>
+        <li><a href="Mon-compte.html">Mon compte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HERO — Grande image d'accueil avec slogan et CTA
+       L'image de fond est définie dans le CSS (#image_princip)
+  ════════════════════════════════════════════════════════════ -->
+  <section id="image_princip">
+    <div class="ima">
+      <h2>Délectez-vous<br>de chaque bouchée</h2>
+      <p>Gâteaux, tartes et biscuits artisanaux pour toutes les occasions</p>
+      <!-- Bouton principal vers la boutique -->
+      <a href="Boutique.html" class="button-1">Découvrir la boutique</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       INTRO — Présentation courte de la marque
+  ════════════════════════════════════════════════════════════ -->
+  <section class="sint">
+    <h6>Découvrez nos gâteaux faits maison</h6>
+    <h1>Bienvenue sur Bolingo Ya Sucre</h1>
+    <p>
+      Créés avec passion et des ingrédients de qualité. Idéaux pour toutes vos
+      occasions, ils allient gourmandise et esthétique. Explorez notre univers
+      sucré et trouvez le gâteau parfait pour votre événement !
+    </p>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       BEST-SELLERS — 3 produits mis en avant sur l'accueil
+  ════════════════════════════════════════════════════════════ -->
+  <section class="section produits">
+    <h3>Nos best-sellers</h3>
+    <div class="produits-grid">
+
+      <!-- Produit 1 -->
+      <div class="produit">
+        <img src="image/image1.jpeg" alt="Millefeuille vanille maison">
+        <h4>Millefeuille Vanille</h4>
+        <p>6,90 €</p>
+        <a href="millefeuille.html" class="button-1">Voir</a>
+      </div>
+
+      <!-- Produit 2 -->
+      <div class="produit">
+        <img src="image/image5.jpeg" alt="Tarte framboise">
+        <h4>Tarte Framboise</h4>
+        <p>5,50 €</p>
+        <a href="tarte-framboise.html" class="button-1">Voir</a>
+      </div>
+
+      <!-- Produit 3 -->
+      <div class="produit">
+        <img src="image/image3.jpeg" alt="Assortiment de macarons">
+        <h4>Assortiment de macarons</h4>
+        <p>9,90 €</p>
+        <a href="macarons.html" class="button-1">Voir</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       OCCASIONS — Appel à l'action pour les commandes personnalisées
+  ════════════════════════════════════════════════════════════ -->
+  <section class="section occasions">
+    <h3>Un événement à fêter ?</h3>
+    <p>Commandez un gâteau personnalisé pour un anniversaire, un mariage ou une surprise gourmande !</p>
+    <a href="Commandes-et-livraison.html" class="button-1">Gâteau sur mesure</a>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       À PROPOS — Histoire de la pâtissière + photo atelier
+  ════════════════════════════════════════════════════════════ -->
+  <section class="section a-propos">
+    <div class="a-propos-content">
+      <img src="image/IMG_0102.JPG" alt="Atelier de pâtisserie Bolingo Ya Sucre" />
+      <div>
+        <h3>Notre histoire</h3>
+        <p>
+          Je suis Merveille, passionnée de pâtisserie depuis l'enfance. Chaque
+          création est faite maison, à partir d'ingrédients locaux et de saison.
+          Mon objectif : offrir du bonheur sucré à chaque bouchée !
+        </p>
+        <a href="Contact.html" class="button-1">En savoir plus</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       TÉMOIGNAGES — Avis clients
+  ════════════════════════════════════════════════════════════ -->
+  <section class="section temoignages">
+    <h3>Ils ont goûté… et adoré !</h3>
+    <div class="temoignages-grid">
+
+      <blockquote>
+        <p>Les meilleurs macarons que j'ai jamais mangés !</p>
+        <cite>– Sophie M.</cite>
+      </blockquote>
+
+      <blockquote>
+        <p>Un gâteau d'anniversaire magnifique et délicieux, merci !</p>
+        <cite>– Thomas D.</cite>
+      </blockquote>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER — Coordonnées, réseaux sociaux, newsletter
+  ════════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Coordonnées -->
+      <div class="footer-section contact">
+        <h3>Contactez-nous</h3>
+        <p>123 Rue des Délices, Paris</p>
+        <p>01 08 25 03 06</p>
+        <p><a href="mailto:contact@bolingo_ya_sucre.fr">contact@bolingo_ya_sucre.fr</a></p>
+        <p>Lundi – Samedi : 9h – 18h<br>Dimanche : 10h – 16h</p>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-section social-media">
+        <h3>Suivez-nous</h3>
+        <div class="social-icons">
+          <a href="#" title="Facebook">Facebook</a><br>
+          <a href="#" title="Instagram">Instagram</a><br>
+          <a href="#" title="Pinterest">Pinterest</a><br>
+          <a href="#" title="TikTok">TikTok</a>
+        </div>
+      </div>
+
+      <!-- Newsletter — le formulaire est géré par script.js -->
+      <div class="footer-section newsletter">
+        <h3>Recevez des offres exclusives</h3>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Votre email" required>
+          <button type="submit">S'inscrire</button>
+        </form>
+        <!-- Message de confirmation affiché par JS -->
+        <p id="newsletter-message" style="display:none;"></p>
+        <p>Promotions, recettes et nouveautés directement dans votre boîte !</p>
+      </div>
+
+    </div>
+
+    <!-- Bas de footer : mentions légales -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bolingo Ya Sucre | Tous droits réservés</p>
+      <p>
+        <a href="#">Mentions légales</a> |
+        <a href="#">Politique de confidentialité</a> |
+        <a href="#">Conditions de vente</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script chargé en dernier pour ne pas bloquer le rendu de la page -->
+  <script src="script.js"></script>
+
+</body>
+</html>

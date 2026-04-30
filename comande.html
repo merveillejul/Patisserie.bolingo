@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Validation de commande – Bolingo Ya Sucre</title>
+  <link rel="stylesheet" href="styl.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Polices Google : Playfair pour les titres, Open Sans pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — Logo + navigation principale
+       Identique sur toutes les pages pour la cohérence
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <h1>Pâtisserie</h1>
+    <nav>
+      <ul id="topmenu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="Boutique.html">Boutique</a></li>
+        <li><a href="Commandes-et-livraison.html">Livraison</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <!-- Badge panier mis à jour dynamiquement par script.js -->
+        <li class="nav-cart">
+          <a href="Panier.html">Panier <span id="cart-count"></span></a>
+        </li>
+        <li><a href="Mon-compte.html">Mon compte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FORMULAIRE DE PAIEMENT
+       script.js gère :
+       - l'interception de la soumission (preventDefault)
+       - la suppression du panier dans localStorage après paiement
+       - l'affichage du message de succès (#successMessage)
+       - le masquage du formulaire après validation
+
+       IMPORTANT : ce formulaire est une simulation visuelle.
+       Pour un vrai paiement en production, intégrer Stripe ou PayPlug.
+  ════════════════════════════════════════════════════════════ -->
+  <main>
+    <div class="containe">
+
+      <h1>Bolingo Ya Sucre</h1>
+      <h2>Validation de votre commande</h2>
+
+      <form id="paymentForm" novalidate>
+
+        <!-- ── Informations personnelles ── -->
+
+        <!-- Nom complet -->
+        <label for="name">Nom complet</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Prénom et nom"
+          required>
+
+        <!-- Adresse email de confirmation -->
+        <label for="email">Adresse e-mail</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="votre@email.fr"
+          required>
+
+        <!-- Sélection du produit commandé -->
+        <label for="product">Produit commandé</label>
+        <select id="product" name="product" required>
+          <option value="">-- Sélectionnez votre produit --</option>
+          <option value="fondant-au-chocolat">Fondant au chocolat</option>
+          <option value="macarons">Macarons assortis</option>
+          <option value="tarte-framboise">Tarte Framboise</option>
+          <option value="millefeuille">Millefeuille Vanille</option>
+          <option value="tarte-citron">Tarte Citron Meringuée</option>
+          <option value="tarte-fraise">Tarte Fraise</option>
+          <option value="flanc">Flanc</option>
+          <option value="brownies">Brownies</option>
+        </select>
+
+        <!-- ── Informations bancaires (simulation uniquement) ── -->
+
+        <!-- Numéro de carte : exactement 16 chiffres -->
+        <label for="card">Numéro de carte bancaire</label>
+        <input
+          type="text"
+          id="card"
+          name="card"
+          maxlength="16"
+          pattern="\d{16}"
+          placeholder="1234 5678 9012 3456"
+          required>
+
+        <!-- Date d'expiration -->
+        <label for="expiry">Date d'expiration</label>
+        <input
+          type="month"
+          id="expiry"
+          name="expiry"
+          required>
+
+        <!-- CVV : exactement 3 chiffres -->
+        <label for="cvv">CVV</label>
+        <input
+          type="text"
+          id="cvv"
+          name="cvv"
+          maxlength="3"
+          pattern="\d{3}"
+          placeholder="123"
+          required>
+
+        <!-- Bouton de validation — intercepté par script.js -->
+        <button class="button-1" type="submit">Valider et payer</button>
+
+      </form>
+
+      <!-- Message de succès affiché par JS après paiement validé
+           Le formulaire est masqué et le panier est vidé -->
+      <div
+        class="success-message"
+        id="successMessage"
+        style="display:none; margin-top: 30px; font-size: 1.1rem;">
+        Merci pour votre achat ! Votre commande a bien été enregistrée.
+        <br><br>
+        <a href="index.html" class="button-1">Retour à l'accueil</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER — Coordonnées, réseaux sociaux, newsletter
+  ════════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Coordonnées -->
+      <div class="footer-section contact">
+        <h3>Contactez-nous</h3>
+        <p>123 Rue des Délices, Paris</p>
+        <p>01 08 25 03 06</p>
+        <p><a href="mailto:contact@bolingo_ya_sucre.fr">contact@bolingo_ya_sucre.fr</a></p>
+        <p>Lundi – Samedi : 9h – 18h<br>Dimanche : 10h – 16h</p>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-section social-media">
+        <h3>Suivez-nous</h3>
+        <div class="social-icons">
+          <a href="#" title="Facebook">Facebook</a><br>
+          <a href="#" title="Instagram">Instagram</a><br>
+          <a href="#" title="Pinterest">Pinterest</a><br>
+          <a href="#" title="TikTok">TikTok</a>
+        </div>
+      </div>
+
+      <!-- Newsletter — géré par script.js -->
+      <div class="footer-section newsletter">
+        <h3>Recevez des offres exclusives</h3>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Votre email" required>
+          <button type="submit">S'inscrire</button>
+        </form>
+        <!-- Message de confirmation affiché par JS -->
+        <p id="newsletter-message" style="display:none;"></p>
+        <p>Promotions, recettes et nouveautés directement dans votre boîte !</p>
+      </div>
+
+    </div>
+
+    <!-- Bas de footer -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bolingo Ya Sucre | Tous droits réservés</p>
+      <p>
+        <a href="#">Mentions légales</a> |
+        <a href="#">Politique de confidentialité</a> |
+        <a href="#">Conditions de vente</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script chargé en dernier pour ne pas bloquer le rendu -->
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commandes & Livraison – Bolingo Ya Sucre</title>
+  <link rel="stylesheet" href="styl.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Polices Google : Playfair pour les titres, Open Sans pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — Logo + navigation principale
+       Identique sur toutes les pages pour la cohérence
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <h1>Pâtisserie</h1>
+    <nav>
+      <ul id="topmenu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="Boutique.html">Boutique</a></li>
+        <li><a href="Commandes-et-livraison.html">Livraison</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <!-- Badge panier mis à jour dynamiquement par script.js -->
+        <li class="nav-cart">
+          <a href="Panier.html">Panier <span id="cart-count"></span></a>
+        </li>
+        <li><a href="Mon-compte.html">Mon compte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION PRINCIPALE — Infos commandes et livraison
+  ════════════════════════════════════════════════════════════ -->
+  <section id="commande-livraison" class="section-livraison">
+    <div class="container">
+
+      <h2>Commandes &amp; Livraison</h2>
+
+      <!-- ── Grille : 2 blocs côte à côte (flex, passe en colonne sur mobile) ── -->
+      <div class="livraison-grid">
+
+        <!-- Bloc 1 : Comment commander -->
+        <div class="livraison-texte">
+          <h3>Comment commander ?</h3>
+          <p>
+            Toutes nos pâtisseries sont préparées à la demande dans notre atelier.
+            Pour garantir fraîcheur et qualité, nous vous conseillons de commander
+            <strong>48h à l'avance</strong> minimum.
+          </p>
+          <ul>
+            <!-- Chaque <li> a un bullet personnalisé défini dans le CSS -->
+            <li>Commandes 7j/7 en ligne</li>
+            <li>Gâteaux personnalisés disponibles (prénom, âge, message…)</li>
+          </ul>
+          <p style="margin-top: 16px;">
+            Pour une commande spéciale, contactez-nous via le
+            <!-- Lien vers le formulaire de contact -->
+            <a href="Contact.html" class="button-1">formulaire de contact</a>
+          </p>
+        </div>
+
+        <!-- Bloc 2 : Livraison et retrait -->
+        <div class="livraison-texte">
+          <h3>Livraison &amp; Retrait</h3>
+          <p>
+            Nous livrons dans toute la région lyonnaise. Vous pouvez aussi venir
+            retirer votre commande à l'atelier sur rendez-vous.
+          </p>
+          <ul>
+            <li>Livraison : Lyon, Villeurbanne, Bron, Caluire, etc.</li>
+            <li>Jours de livraison : mardi à samedi, de 10h à 18h</li>
+            <li>Frais de livraison : à partir de 5 €, offerts dès 70 € d'achat</li>
+            <li>Retrait gratuit à l'atelier (adresse communiquée après commande)</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- ── Boutons d'action ── -->
+      <div class="livraison-cta">
+        <a href="Boutique.html" class="button-1">Commander une douceur</a>
+        <a href="Contact.html" class="button-1">Demande personnalisée</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER — Coordonnées, réseaux sociaux, newsletter
+  ════════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Coordonnées -->
+      <div class="footer-section contact">
+        <h3>Contactez-nous</h3>
+        <p>123 Rue des Délices, Paris</p>
+        <p>01 08 25 03 06</p>
+        <p><a href="mailto:contact@bolingo_ya_sucre.fr">contact@bolingo_ya_sucre.fr</a></p>
+        <p>Lundi – Samedi : 9h – 18h<br>Dimanche : 10h – 16h</p>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-section social-media">
+        <h3>Suivez-nous</h3>
+        <div class="social-icons">
+          <a href="#" title="Facebook">Facebook</a><br>
+          <a href="#" title="Instagram">Instagram</a><br>
+          <a href="#" title="Pinterest">Pinterest</a><br>
+          <a href="#" title="TikTok">TikTok</a>
+        </div>
+      </div>
+
+      <!-- Newsletter — géré par script.js -->
+      <div class="footer-section newsletter">
+        <h3>Recevez des offres exclusives</h3>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Votre email" required>
+          <button type="submit">S'inscrire</button>
+        </form>
+        <!-- Message de confirmation affiché par JS -->
+        <p id="newsletter-message" style="display:none;"></p>
+        <p>Promotions, recettes et nouveautés directement dans votre boîte !</p>
+      </div>
+
+    </div>
+
+    <!-- Bas de footer -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bolingo Ya Sucre | Tous droits réservés</p>
+      <p>
+        <a href="#">Mentions légales</a> |
+        <a href="#">Politique de confidentialité</a> |
+        <a href="#">Conditions de vente</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script chargé en dernier pour ne pas bloquer le rendu -->
+  <script src="script.js"></script>
+
+</body>
+</html>

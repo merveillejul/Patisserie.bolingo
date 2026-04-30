@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Bolingo Ya Sucre</title>
+  <link rel="stylesheet" href="styl.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Polices Google : Playfair pour les titres, Open Sans pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — Logo + navigation principale
+       Identique sur toutes les pages pour la cohérence
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <h1>Pâtisserie</h1>
+    <nav>
+      <ul id="topmenu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="Boutique.html">Boutique</a></li>
+        <li><a href="Commandes-et-livraison.html">Livraison</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <!-- Badge panier mis à jour dynamiquement par script.js -->
+        <li class="nav-cart">
+          <a href="Panier.html">Panier <span id="cart-count"></span></a>
+        </li>
+        <li><a href="Mon-compte.html">Mon compte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION CONTACT — Formulaire de contact
+       À la soumission, script.js affiche un message de confirmation
+       puis redirige vers merci.html après 1.5 secondes
+  ════════════════════════════════════════════════════════════ -->
+  <section id="contact" class="section-contact">
+    <div class="container">
+
+      <h2>Contactez-moi</h2>
+      <p class="intro">
+        Une question, une commande spéciale, une demande de gâteau personnalisé ?
+        Écrivez-moi, je vous réponds avec plaisir.
+      </p>
+
+      <div class="contact-grid">
+
+        <!-- ── Formulaire principal ── -->
+        <form class="contact-form" id="contact-form" novalidate>
+
+          <!-- Message de succès affiché par JS avant redirection -->
+          <div id="form-message" class="form-message" style="display:none;">
+            Merci ! Votre message a bien été envoyé.
+          </div>
+
+          <!-- Champ Nom -->
+          <label for="nom">Nom :</label>
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            placeholder="Votre nom"
+            required>
+
+          <!-- Champ Prénom -->
+          <label for="prenom">Prénom :</label>
+          <input
+            type="text"
+            id="prenom"
+            name="prenom"
+            placeholder="Votre prénom"
+            required>
+
+          <!-- Champ Email -->
+          <label for="email">Email :</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="votre@email.fr"
+            required>
+
+          <!-- Champ Sujet (optionnel) -->
+          <label for="sujet">Sujet :</label>
+          <input
+            type="text"
+            id="sujet"
+            name="sujet"
+            placeholder="Ex : Commande anniversaire">
+
+          <!-- Champ Message -->
+          <label for="message">Message :</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Décrivez votre demande..."
+            required></textarea>
+
+          <!-- Bouton d'envoi — la soumission est interceptée par script.js -->
+          <button class="button-1" type="submit">Envoyer</button>
+
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER — Coordonnées, réseaux sociaux, newsletter
+  ════════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Coordonnées -->
+      <div class="footer-section contact">
+        <h3>Contactez-nous</h3>
+        <p>123 Rue des Délices, Paris</p>
+        <p>01 08 25 03 06</p>
+        <!-- CORRECTION : href="mailto:" était manquant dans la version originale -->
+        <p><a href="mailto:contact@bolingo_ya_sucre.fr">contact@bolingo_ya_sucre.fr</a></p>
+        <p>Lundi – Samedi : 9h – 18h<br>Dimanche : 10h – 16h</p>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-section social-media">
+        <h3>Suivez-nous</h3>
+        <div class="social-icons">
+          <a href="#" title="Facebook">Facebook</a><br>
+          <a href="#" title="Instagram">Instagram</a><br>
+          <a href="#" title="Pinterest">Pinterest</a><br>
+          <a href="#" title="TikTok">TikTok</a>
+        </div>
+      </div>
+
+      <!-- Newsletter — géré par script.js -->
+      <div class="footer-section newsletter">
+        <h3>Recevez des offres exclusives</h3>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Votre email" required>
+          <button type="submit">S'inscrire</button>
+        </form>
+        <!-- Message de confirmation affiché par JS -->
+        <p id="newsletter-message" style="display:none;"></p>
+        <p>Promotions, recettes et nouveautés directement dans votre boîte !</p>
+      </div>
+
+    </div>
+
+    <!-- Bas de footer -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bolingo Ya Sucre | Tous droits réservés</p>
+      <p>
+        <a href="#">Mentions légales</a> |
+        <a href="#">Politique de confidentialité</a> |
+        <a href="#">Conditions de vente</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script chargé en dernier pour ne pas bloquer le rendu -->
+  <script src="script.js"></script>
+
+</body>
+</html>

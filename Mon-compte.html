@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon Compte – Bolingo Ya Sucre</title>
+  <link rel="stylesheet" href="styl.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — Logo + navigation principale
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <h1>Pâtisserie</h1>
+    <nav>
+      <ul id="topmenu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="Boutique.html">Boutique</a></li>
+        <li><a href="Commandes-et-livraison.html">Livraison</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li class="nav-cart"><a href="Panier.html">Panier <span id="cart-count"></span></a></li>
+        <li><a href="Mon-compte.html">Mon compte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION MON COMPTE — Onglets connexion / inscription
+       Pas de backend : simulation avec localStorage
+  ════════════════════════════════════════════════════════════ -->
+  <main class="compte-wrapper">
+    <div class="compte-card">
+
+      <!-- ── Onglets ── -->
+      <div class="compte-tabs">
+        <button class="compte-tab active" id="tab-connexion" onclick="switchTab('connexion')">Se connecter</button>
+        <button class="compte-tab" id="tab-inscription" onclick="switchTab('inscription')">Créer un compte</button>
+      </div>
+
+      <!-- ══════════════════════════════════════════════════════
+           PANNEAU 1 — Connexion
+      ═══════════════════════════════════════════════════════ -->
+      <div class="compte-panel active" id="panel-connexion">
+        <h2>Bon retour !</h2>
+        <form id="form-connexion" novalidate>
+
+          <!-- Email -->
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" name="email" placeholder="votre@email.fr" required />
+
+          <!-- Mot de passe -->
+          <label for="login-password">Mot de passe</label>
+          <input type="password" id="login-password" name="password" placeholder="Votre mot de passe" required />
+
+          <!-- Bouton connexion -->
+          <button class="button-1" type="submit">Se connecter</button>
+
+        </form>
+
+        <!-- Message succès/erreur -->
+        <p class="compte-msg" id="msg-connexion"></p>
+
+        <!-- Lien vers inscription -->
+        <p style="text-align:center; margin-top:20px; font-size:0.88rem; color:var(--brun-clair);">Pas encore de compte ? <a href="#" onclick="switchTab('inscription'); return false;" style="color:var(--rose-fonce); font-weight:700;">Créer un compte</a></p>
+
+      </div>
+
+      <!-- ══════════════════════════════════════════════════════
+           PANNEAU 2 — Inscription
+      ═══════════════════════════════════════════════════════ -->
+      <div class="compte-panel" id="panel-inscription">
+        <h2>Créer un compte</h2>
+        <form id="form-inscription" novalidate>
+
+          <!-- Email -->
+          <label for="reg-email">Email</label>
+          <input type="email" id="reg-email" name="email" placeholder="votre@email.fr" required />
+
+          <!-- Mot de passe -->
+          <label for="reg-password">Mot de passe</label>
+          <input type="password" id="reg-password" name="password" placeholder="Minimum 6 caractères" minlength="6" required />
+
+          <!-- Confirmation -->
+          <label for="reg-confirm">Confirmer le mot de passe</label>
+          <input type="password" id="reg-confirm" name="confirm" placeholder="Répétez votre mot de passe" required />
+
+          <!-- Bouton inscription -->
+          <button class="button-1" type="submit">Créer mon compte</button>
+
+        </form>
+
+        <!-- Message succès/erreur -->
+        <p class="compte-msg" id="msg-inscription"></p>
+
+        <!-- Lien vers connexion -->
+        <p style="text-align:center; margin-top:20px; font-size:0.88rem; color:var(--brun-clair);">Déjà un compte ? <a href="#" onclick="switchTab('connexion'); return false;" style="color:var(--rose-fonce); font-weight:700;">Se connecter</a></p>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-container">
+
+      <div class="footer-section contact">
+        <h3>Contactez-nous</h3>
+        <p>123 Rue des Délices, Paris</p>
+        <p>01 08 25 03 06</p>
+        <p><a href="mailto:contact@bolingo_ya_sucre.fr">contact@bolingo_ya_sucre.fr</a></p>
+        <p>Lundi – Samedi : 9h – 18h<br>Dimanche : 10h – 16h</p>
+      </div>
+
+      <div class="footer-section social-media">
+        <h3>Suivez-nous</h3>
+        <div class="social-icons">
+          <a href="#" title="Facebook">Facebook</a><br>
+          <a href="#" title="Instagram">Instagram</a><br>
+          <a href="#" title="Pinterest">Pinterest</a><br>
+          <a href="#" title="TikTok">TikTok</a>
+        </div>
+      </div>
+
+      <div class="footer-section newsletter">
+        <h3>Recevez des offres exclusives</h3>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Votre email" required>
+          <button type="submit">S'inscrire</button>
+        </form>
+        <p id="newsletter-message" style="display:none;"></p>
+        <p>Promotions, recettes et nouveautés directement dans votre boîte !</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bolingo Ya Sucre | Tous droits réservés</p>
+      <p><a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a> | <a href="#">Conditions de vente</a></p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SCRIPTS — Onglets + formulaires compte
+  ════════════════════════════════════════════════════════════ -->
+  <script>
+    /* ── Basculer entre les onglets ── */
+    function switchTab(tab) {
+      document.querySelectorAll('.compte-tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.compte-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('tab-' + tab).classList.add('active');
+      document.getElementById('panel-' + tab).classList.add('active');
+    }
+
+    /* ── Connexion ── */
+    document.getElementById('form-connexion').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const email    = document.getElementById('login-email').value.trim();
+      const password = document.getElementById('login-password').value;
+      const msg      = document.getElementById('msg-connexion');
+      const compte   = JSON.parse(localStorage.getItem('bys_compte') || 'null');
+
+      if (!compte) {
+        /* Aucun compte enregistré */
+        msg.className = 'compte-msg error';
+        msg.textContent = 'Aucun compte trouvé. Veuillez créer un compte.';
+      } else if (compte.email !== email || compte.password !== password) {
+        /* Mauvais identifiants */
+        msg.className = 'compte-msg error';
+        msg.textContent = 'Email ou mot de passe incorrect.';
+      } else {
+        /* Connexion réussie */
+        msg.className = 'compte-msg success';
+        msg.textContent = 'Connexion réussie ! Bienvenue ' + email + ' !';
+        this.reset();
+        setTimeout(() => { window.location.href = 'index.html'; }, 2000);
+      }
+    });
+
+    /* ── Inscription ── */
+    document.getElementById('form-inscription').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const email    = document.getElementById('reg-email').value.trim();
+      const password = document.getElementById('reg-password').value;
+      const confirm  = document.getElementById('reg-confirm').value;
+      const msg      = document.getElementById('msg-inscription');
+
+      if (password !== confirm) {
+        /* Mots de passe différents */
+        msg.className = 'compte-msg error';
+        msg.textContent = 'Les mots de passe ne correspondent pas.';
+        return;
+      }
+
+      if (password.length < 6) {
+        /* Mot de passe trop court */
+        msg.className = 'compte-msg error';
+        msg.textContent = 'Le mot de passe doit contenir au moins 6 caractères.';
+        return;
+      }
+
+      /* Sauvegarde dans localStorage */
+      localStorage.setItem('bys_compte', JSON.stringify({ email, password }));
+
+      /* Succès */
+      msg.className = 'compte-msg success';
+      msg.textContent = 'Compte créé ! Vous pouvez maintenant vous connecter.';
+      this.reset();
+
+      /* Bascule vers connexion après 2 secondes */
+      setTimeout(() => {
+        switchTab('connexion');
+        msg.className = 'compte-msg';
+        msg.textContent = '';
+      }, 2000);
+    });
+  </script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

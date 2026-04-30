@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boutique – Bolingo Ya Sucre</title>
+  <link rel="stylesheet" href="styl.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Polices Google : Playfair pour les titres, Open Sans pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — Logo + navigation principale
+       Identique sur toutes les pages pour la cohérence
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <h1>Pâtisserie</h1>
+    <nav>
+      <ul id="topmenu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="Boutique.html">Boutique</a></li>
+        <li><a href="Commandes-et-livraison.html">Livraison</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <!-- Badge panier mis à jour dynamiquement par script.js -->
+        <li class="nav-cart">
+          <a href="Panier.html">Panier <span id="cart-count"></span></a>
+        </li>
+        <li><a href="Mon-compte.html">Mon compte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       CONTENU PRINCIPAL — Grille de tous les produits
+  ════════════════════════════════════════════════════════════ -->
+  <main class="section container">
+
+    <h2>Notre sélection de douceurs</h2>
+    <p>Des pâtisseries artisanales faites maison, pour toutes vos envies sucrées.</p>
+
+    <!-- ── Grille produits : rangée 1 ── -->
+    <div class="produits-grid">
+
+      <!-- Produit 1 : Tarte Framboise -->
+      <div class="produit">
+        <a href="tarte-framboise.html">
+          <img src="image/image5.jpeg" alt="Tarte Framboise">
+          <h4>Tarte Framboise</h4>
+        </a>
+        <p>5,50 €</p>
+        <a href="tarte-framboise.html" class="button-1">Voir le produit</a>
+      </div>
+
+      <!-- Produit 2 : Millefeuille Vanille -->
+      <div class="produit">
+        <a href="millefeuille.html">
+          <img src="image/image1.jpeg" alt="Millefeuille Vanille">
+          <h4>Millefeuille Vanille</h4>
+        </a>
+        <p>6,90 €</p>
+        <a href="millefeuille.html" class="button-1">Voir le produit</a>
+      </div>
+
+      <!-- Produit 3 : Macarons -->
+      <div class="produit">
+        <a href="macarons.html">
+          <img src="image/image3.jpeg" alt="Macarons assortis boîte de 6">
+          <h4>Macarons Assortis (boîte de 6)</h4>
+        </a>
+        <p>9,90 €</p>
+        <a href="macarons.html" class="button-1">Voir le produit</a>
+      </div>
+
+      <!-- Produit 4 : Tarte Citron Meringuée -->
+      <div class="produit">
+        <a href="tarte-citron.html">
+          <img src="image/image8.jpeg" alt="Tarte citron meringuée">
+          <h4>Tarte Citron Meringuée</h4>
+        </a>
+        <p>5,90 €</p>
+        <a href="tarte-citron.html" class="button-1">Voir le produit</a>
+      </div>
+
+    </div>
+
+    <!-- ── Grille produits : rangée 2 ── -->
+    <div class="produits-grid">
+
+      <!-- Produit 5 : Tarte Fraise -->
+      <div class="produit">
+        <a href="tarte-fraise.html">
+          <img src="image/image7.jpeg" alt="Tarte Fraise">
+          <h4>Tarte Fraise</h4>
+        </a>
+        <p>5,50 €</p>
+        <a href="tarte-fraise.html" class="button-1">Voir le produit</a>
+      </div>
+
+      <!-- Produit 6 : Flanc -->
+      <div class="produit">
+        <a href="flanc.html">
+          <img src="image/image6.jpeg" alt="Flanc pâtissier">
+          <h4>Flanc</h4>
+        </a>
+        <p>6,90 €</p>
+        <a href="flanc.html" class="button-1">Voir le produit</a>
+      </div>
+
+      <!-- Produit 7 : Fondant au chocolat -->
+      <div class="produit">
+        <a href="fondant-au-chocolat.html">
+          <img src="image/image4.jpeg" alt="Fondant au chocolat">
+          <h4>Fondant au Chocolat</h4>
+        </a>
+        <p>6,00 €</p>
+        <a href="fondant-au-chocolat.html" class="button-1">Voir le produit</a>
+      </div>
+
+      <!-- Produit 8 : Brownies -->
+      <div class="produit">
+        <a href="brownies.html">
+          <img src="image/image0.jpeg" alt="Brownies maison">
+          <h4>Brownies</h4>
+        </a>
+        <p>8,00 €</p>
+        <a href="brownies.html" class="button-1">Voir le produit</a>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER — Coordonnées, réseaux sociaux, newsletter
+  ════════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Coordonnées -->
+      <div class="footer-section contact">
+        <h3>Contactez-nous</h3>
+        <p>123 Rue des Délices, Paris</p>
+        <p>01 08 25 03 06</p>
+        <p><a href="mailto:contact@bolingo_ya_sucre.fr">contact@bolingo_ya_sucre.fr</a></p>
+        <p>Lundi – Samedi : 9h – 18h<br>Dimanche : 10h – 16h</p>
+      </div>
+
+      <!-- Réseaux sociaux -->
+      <div class="footer-section social-media">
+        <h3>Suivez-nous</h3>
+        <div class="social-icons">
+          <a href="#" title="Facebook">Facebook</a><br>
+          <a href="#" title="Instagram">Instagram</a><br>
+          <a href="#" title="Pinterest">Pinterest</a><br>
+          <a href="#" title="TikTok">TikTok</a>
+        </div>
+      </div>
+
+      <!-- Newsletter — géré par script.js -->
+      <div class="footer-section newsletter">
+        <h3>Recevez des offres exclusives</h3>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Votre email" required>
+          <button type="submit">S'inscrire</button>
+        </form>
+        <!-- Message de confirmation affiché par JS -->
+        <p id="newsletter-message" style="display:none;"></p>
+        <p>Promotions, recettes et nouveautés directement dans votre boîte !</p>
+      </div>
+
+    </div>
+
+    <!-- Bas de footer -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bolingo Ya Sucre | Tous droits réservés</p>
+      <p>
+        <a href="#">Mentions légales</a> |
+        <a href="#">Politique de confidentialité</a> |
+        <a href="#">Conditions de vente</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script chargé en dernier pour ne pas bloquer le rendu -->
+  <script src="script.js"></script>
+
+</body>
+</html>
